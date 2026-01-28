@@ -1,0 +1,14 @@
+.card--wrapper {
+  width: 100%;
+  max-width: 1200px;
+  background: #1d2333;
+  border-radius: 10px;
+  box-sizing: border-box;
+  margin: auto;
+}
+
+@media (prefers-color-scheme: light) {
+  .card--wrapper {
+    background: #fff;
+  }
+}

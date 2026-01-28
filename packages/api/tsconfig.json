@@ -1,0 +1,22 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist",
+    "experimentalDecorators": true,
+    "moduleResolution": "bundler",
+    "types": ["node", "vitest/globals"],
+    "baseUrl": "src",
+    "paths": {
+      "@/*": ["./*"],
+      "@entities/*": ["Entities/*"],
+      "@repositories/*": ["Repositories/*"],
+      "@commands/*": ["Commands/*"],
+      "@controllers/*": ["Controllers/*"],
+      "@middleware/*": ["Middleware/*"]
+    }
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}

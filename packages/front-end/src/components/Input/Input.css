@@ -1,0 +1,40 @@
+label {
+  display: block;
+  font-size: .8rem;
+}
+
+input {
+  display: block;
+  padding: 5px;
+  font-size: 1.2rem;
+  border: 1px solid white;
+  background: transparent;
+  border-left: 0;
+  border-top: 0;
+  border-right: 0;
+}
+
+input.errors {
+  background: #402121;
+  border-color: red;
+}
+
+.input--wrapper {
+    display: flex;
+    flex-direction: column;
+}
+
+.input--errors--container {
+  color: red;
+  font-size: .8rem;
+}
+
+.input--errors--container>ul {
+  margin: 0;
+}
+
+@media (prefers-color-scheme: light) {
+  input {
+    background: white;
+  }
+}
